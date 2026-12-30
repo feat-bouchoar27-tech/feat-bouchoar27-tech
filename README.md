@@ -23,7 +23,7 @@ Contact : [fatimaezzahrait2004@gmail.com](mailto:fatimaezzahrait2004@gmail.com) 
 | --- | --- | --- | --- |
 | [alerte-3d](https://github.com/feat-bouchoar27-tech/alerte-3d) | Simulation multi-agents d'une évacuation pendant une crue : des habitants raisonnent avec des LLM. *En binôme avec Manal Lakhmamra.* | 42 habitants sur 100 mis à l'abri avec des agents LLM, contre 9 avec des règles | LangGraph, RAG, Ollama, Kafka, PostgreSQL, Spark, Godot |
 | [raffinerie-iot](https://github.com/feat-bouchoar27-tech/raffinerie-iot) | Pipeline temps réel de capteurs industriels et détection d'anomalies. *Projet d'équipe.* | F1 = 0,82 contre 0,31 avec des seuils fixes | MQTT, Kafka, TimescaleDB, Grafana, scikit-learn |
-| [hospiplan](https://github.com/feat-bouchoar27-tech/hospiplan) | Génération automatique des plannings du personnel hospitalier sous contraintes. *Projet d'équipe.* | 8 contraintes légales vérifiées | Django REST, PostgreSQL, React, Docker |
+| [[HospiPlan Al-Amal](https://github.com/feat-bouchoar27-tech/hospiplan) | Génération automatique des plannings du personnel hospitalier sous contraintes. *Projet d'équipe.* | 8 contraintes légales vérifiées | Django REST, PostgreSQL, React, Docker |
 | [RoomBook](https://github.com/feat-bouchoar27-tech/RoomBook) | Application SaaS de réservation de salles en microservices, déployée sur Azure (Cloud Startup Challenge). *En équipe avec Manal Lakhmamra et Ismail Moussaoui.* | 3 microservices, communication REST et par événements | Azure, Python, React, PostgreSQL, Azure Functions |
 | [ImmoVision360](https://github.com/feat-bouchoar27-tech/ImmoVision360) | Étude de la gentrification à Paris à partir des annonces Airbnb | 81 853 annonces analysées | Python, pandas, PostgreSQL |
 
